@@ -118,8 +118,16 @@ urban issues through a map-based interface.
 
 ## 💼 Professional Experience
 
-- **Çelebi Aviation** — Internship
-- **Software Persona** — Software Development Program
+- **Devoplus** — Software Development Intern
+- **Çelebi Aviation** — Intern
+
+## 🎓 Professional Development
+
+- **Software Persona** — Software Development Program (Ongoing)
+  - Backend Development
+  - Web Technologies
+  - SQL & Database Management
+  - Mobile Development
 
 ---
 
